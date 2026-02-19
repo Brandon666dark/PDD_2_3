@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluador de Números Pro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Evaluador de Números</h1>
+
+        <div class="input-group">
+            <input type="number" id="numeroInput" placeholder="Ej: 42">
+            <button id="btnEvaluar" class="btn-primary">Evaluar</button>
+            <button id="btnLimpiar" class="btn-secondary">Limpiar</button>
+        </div>
+
+        <div id="resultado" class="mensaje-resultado"></div>
+
+        <hr>
+
+        <div class="stats">
+            <p id="contador">Evaluados: 0</p>
+            <p id="mayorNumero">Máximo: -</p>
+        </div>
+
+        <h3>Historial:</h3>
+        <ul id="historial" class="lista-historial"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

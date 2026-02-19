@@ -1,0 +1,84 @@
+/* Variables para colores consistentes */
+:root {
+    --primary: #2563eb;
+    --red: #dc2626;
+    --blue: #2563eb;
+    --orange: #ea580c;
+    --green: #16a34a;
+    --purple: #9333ea;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f3f4f6;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.container {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 450px;
+}
+
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input[type="number"] {
+    flex-grow: 1;
+    padding: 8px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    outline: none;
+}
+
+button {
+    padding: 8px 16px;
+    border-radius: 6px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.btn-primary { background-color: var(--primary); color: white; }
+.btn-secondary { background-color: #6b7280; color: white; }
+button:hover { opacity: 0.9; }
+
+.mensaje-resultado {
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-align: center;
+    min-height: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Clases dinámicas de JS */
+.rojo { color: var(--red); }
+.azul { color: var(--blue); }
+.naranja { color: var(--orange); }
+.verde { color: var(--green); }
+.purpura { color: var(--purple); }
+.negro { color: #374151; }
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    color: #4b5563;
+}
+
+.lista-historial {
+    max-height: 150px;
+    overflow-y: auto;
+    background: #f9fafb;
+    padding: 10px 30px;
+    border-radius: 6px;
+}
